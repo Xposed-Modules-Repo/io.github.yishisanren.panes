@@ -125,6 +125,7 @@ Android 15 及以上。實測支援：
 
 - 下載：本頁 [Releases](https://github.com/Xposed-Modules-Repo/io.github.yishisanren.panes/releases/latest) 裡的 APK。
 - 問題與建議：[github.com/yishisanren/panes-feedback](https://github.com/yishisanren/panes-feedback)，或格窗裡的「說明與意見」（機型和版本會自動填好）。
+- 交流：[Telegram 交流群](https://t.me/panes_chat)，新版本通知看 [Telegram 更新頻道](https://t.me/panes_updates)。
 
 ## 致謝
 

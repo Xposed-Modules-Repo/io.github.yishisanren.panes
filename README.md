@@ -125,6 +125,7 @@ Ported and heavily modified ROMs may work, but problems on them are not fixed.
 
 - Download: the APK under [Releases](https://github.com/Xposed-Modules-Repo/io.github.yishisanren.panes/releases/latest) on this page.
 - Bugs and ideas: [github.com/yishisanren/panes-feedback](https://github.com/yishisanren/panes-feedback), or **Help & feedback** inside Panes, which fills in your phone and version for you.
+- Community: [Telegram group](https://t.me/panes_chat) for questions and discussion, [Telegram channel](https://t.me/panes_updates) for new versions.
 
 ## Credits
 
@@ -242,6 +243,7 @@ Android 14 及以上。实测支持：小米 HyperOS、ColorOS（OPPO、一加�
 
 - 下载：本页「版本」里的 APK，或 [夸克网盘](https://pan.quark.cn/s/bb615e3d0d68?pwd=X5gm#/list/share)
 - 反馈：[问题与建议问卷](https://my.feishu.cn/share/base/shrcn7gYOpCevm4vjtweE4Vyywh)
+- 交流：[Telegram 交流群](https://t.me/panes_chat)，新版本通知看 [Telegram 更新频道](https://t.me/panes_updates)
 
 ## 致谢
 

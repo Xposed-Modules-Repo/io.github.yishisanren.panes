@@ -125,6 +125,7 @@ Android 15 以降。動作確認済み：
 
 - ダウンロード：このページの [Releases](https://github.com/Xposed-Modules-Repo/io.github.yishisanren.panes/releases/latest) にある APK。
 - 不具合や要望：[github.com/yishisanren/panes-feedback](https://github.com/yishisanren/panes-feedback)、または Panes 内の **ヘルプとフィードバック**（機種とバージョンが自動で入力されます）。
+- コミュニティ：質問や雑談は [Telegram グループ](https://t.me/panes_chat)、新しいバージョンのお知らせは [Telegram チャンネル](https://t.me/panes_updates)。
 
 ## 謝辞
 

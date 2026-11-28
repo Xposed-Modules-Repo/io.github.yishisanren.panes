@@ -125,6 +125,7 @@ Android 15 이상. 동작 확인:
 
 - 다운로드: 이 페이지 [Releases](https://github.com/Xposed-Modules-Repo/io.github.yishisanren.panes/releases/latest)의 APK.
 - 버그와 제안: [github.com/yishisanren/panes-feedback](https://github.com/yishisanren/panes-feedback), 또는 Panes 안의 **도움말 및 피드백**(기종과 버전이 자동으로 입력됩니다).
+- 커뮤니티: 질문과 이야기는 [Telegram 그룹](https://t.me/panes_chat), 새 버전 소식은 [Telegram 채널](https://t.me/panes_updates).
 
 ## 감사
 
