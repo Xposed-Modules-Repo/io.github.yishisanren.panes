@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/LSPosed-Required-C62828?style=flat" alt="LSPosed required">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.md#格窗工作台">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.md#panes">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
 Panes는 LSPosed 모듈입니다. 화면을 작업대로 바꿉니다. **작업하는 큰 창 하나, 그 옆에 작은 창 한 줄.** 작은 창 안의 앱은 실제로 실행 중이어서 영상은 계속 재생되고 피드도 계속 움직입니다. 작은 창을 탭하면 그 자리에서 큰 창과 바뀝니다. 휴대폰, 폴더블, 태블릿, 세로든 가로든 사용법은 같습니다.
 

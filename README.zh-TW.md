@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/LSPosed-Required-C62828?style=flat" alt="LSPosed required">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.md#格窗工作台">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.md#panes">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
 格窗是一個 LSPosed 模組，把螢幕變成一張工作台：**一個大窗做事，旁邊一列小窗候著**。小窗裡是真實執行中的應用，畫面一直在動，點一下就和大窗互換。直立式手機、摺疊機、平板，直拿、橫拿，都是同一套用法。
 

@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/LSPosed-Required-C62828?style=flat" alt="LSPosed required">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.md#格窗工作台">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.md#panes">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
 Panes は LSPosed モジュールです。画面を作業台に変えます。**作業用の大窓がひとつ、その横に小窓の列。** 小窓の中身は実際に動いているアプリで、動画は再生を続け、フィードも流れ続けます。小窓をタップすると、その場で大窓と入れ替わります。スマホ、折りたたみ、タブレット、縦でも横でも使い方は同じです。
 
